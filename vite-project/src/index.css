@@ -1,0 +1,59 @@
+body {
+  background-color: black;
+  margin: 0;
+}
+
+/* Heading */
+.heading {
+  color: white;
+  font-size: 80px;
+  text-align: center;
+  text-decoration: underline;
+  margin: 30px 0;
+}
+
+/* Slider container */
+.slider {
+  position: relative;   /* ⭐ MOST IMPORTANT */
+  width: 700px;
+  margin: auto;
+}
+
+/* Image */
+.slider img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.8);
+}
+
+/* Common button */
+.btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,0.85);
+  border: none;
+  font-size: 40px;
+  padding: 12px 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Left button */
+.left-btn {
+  left: -60px;
+}
+
+/* Right button */
+.right-btn {
+  right: -60px;
+}
+
+/* Hover effect */
+.btn:hover {
+  background-color: blue;
+  color: white;
+  box-shadow: 0 0 20px blue;
+  transform: translateY(-50%) scale(1.15);
+}
